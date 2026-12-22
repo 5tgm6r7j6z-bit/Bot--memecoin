@@ -1,15 +1,9 @@
 {
-  "cassa": 0.0,
-  "posizione": {
-    "indirizzo": "EZw3SQjyjeSTbeSQUoPf5cYSrMyBhffbU5ih9sfppump",
-    "simbolo": "SANTADOGE",
-    "mancanti": 0,
-    "prezzo": 0.0003481,
-    "investito": 10.961109230769232
-  },
+  "cassa": 4.207863923134378,
+  "posizione": null,
   "visti": [
     "A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump",
     "EZw3SQjyjeSTbeSQUoPf5cYSrMyBhffbU5ih9sfppump"
   ],
-  "fermo": false
+  "fermo": true
 }
