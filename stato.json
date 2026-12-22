@@ -1,12 +1,6 @@
 {
-  "cassa": 0.0,
-  "posizione": {
-    "indirizzo": "A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump",
-    "simbolo": "BANTHROPIC",
-    "mancanti": 0,
-    "prezzo": 0.00169,
-    "investito": 19.5
-  },
+  "cassa": 11.286846153846154,
+  "posizione": null,
   "visti": [
     "A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump"
   ],
