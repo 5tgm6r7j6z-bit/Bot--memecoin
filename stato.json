@@ -1,9 +1,114 @@
 {
-  "cassa": 4.207863923134378,
-  "posizione": null,
-  "visti": [
-    "A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump",
-    "EZw3SQjyjeSTbeSQUoPf5cYSrMyBhffbU5ih9sfppump"
-  ],
-  "fermo": true
+ "token": {
+  "ECMi7zsSKzx8s5YVLFtaosLNtmhbS6f2Dwfp16n7pump": {
+   "nome": "Anikura",
+   "punti": 3,
+   "inizio": 1797977495.9340365,
+   "prezzo": 2.195e-05,
+   "ultimo": 1.0,
+   "massimo": 1.0,
+   "mancanti": 0,
+   "esito": null,
+   "chiuso": false
+  },
+  "GZ5nxj37MmMob2NBaSEMH23qekij3K3LTET7Nma9pump": {
+   "nome": "PILLMAS",
+   "punti": 4,
+   "inizio": 1797977495.9340365,
+   "prezzo": 0.0001521,
+   "ultimo": 1.0,
+   "massimo": 1.0,
+   "mancanti": 0,
+   "esito": null,
+   "chiuso": false
+  },
+  "12cM3EE5NFfJie8kQvwAv1NokXq5PqW3HBccFPjKpump": {
+   "nome": "ROBO",
+   "punti": 4,
+   "inizio": 1797977495.9340365,
+   "prezzo": 0.0002039,
+   "ultimo": 1.0,
+   "massimo": 1.0,
+   "mancanti": 0,
+   "esito": null,
+   "chiuso": false
+  },
+  "24vweWG3BBY1Bn8EyVRF34q9vKdaHP5eSuvFV18dyixu": {
+   "nome": "NOTE",
+   "punti": 2,
+   "inizio": 1797977495.9340365,
+   "prezzo": 9.753e-05,
+   "ultimo": 1.0,
+   "massimo": 1.0,
+   "mancanti": 0,
+   "esito": null,
+   "chiuso": false
+  },
+  "6beEYCVeDAYhyPJYDt6rXz7KUEfhsTyUh5aAxUmaP4Bv": {
+   "nome": "zANT",
+   "punti": 4,
+   "inizio": 1797977495.9340365,
+   "prezzo": 0.0002646,
+   "ultimo": 1.0,
+   "massimo": 1.0,
+   "mancanti": 0,
+   "esito": null,
+   "chiuso": false
+  },
+  "s46BBVokktdnsXfEpNQcCJ4S4UGeZG5xtuEJTAzcash": {
+   "nome": "zANT",
+   "punti": 3,
+   "inizio": 1797977495.9340365,
+   "prezzo": 4.957e-05,
+   "ultimo": 1.0,
+   "massimo": 1.0,
+   "mancanti": 0,
+   "esito": null,
+   "chiuso": false
+  },
+  "3tBHmQBxaMDGbq3TEBu3JM39UJ8tX82Na3g3YMmemeos": {
+   "nome": "MEMEOS",
+   "punti": 3,
+   "inizio": 1797977495.9340365,
+   "prezzo": 0.0001853,
+   "ultimo": 1.0,
+   "massimo": 1.0,
+   "mancanti": 0,
+   "esito": null,
+   "chiuso": false
+  },
+  "A5Maz7in6b23icxV5BRz2wiF3yZtgNyUQG2kVhVVpump": {
+   "nome": "Zetch",
+   "punti": 3,
+   "inizio": 1797977495.9340365,
+   "prezzo": 1.772e-05,
+   "ultimo": 1.0,
+   "massimo": 1.0,
+   "mancanti": 0,
+   "esito": null,
+   "chiuso": false
+  },
+  "R5cJa46bYHMYrX1uCapJoHths1Y5Pd1uDtxbYZSyrUp": {
+   "nome": "SYRUP",
+   "punti": 4,
+   "inizio": 1797977495.9340365,
+   "prezzo": 0.0001202,
+   "ultimo": 1.0,
+   "massimo": 1.0,
+   "mancanti": 0,
+   "esito": null,
+   "chiuso": false
+  },
+  "BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump": {
+   "nome": "CLANKER",
+   "punti": 4,
+   "inizio": 1797977495.9340365,
+   "prezzo": 8.395e-05,
+   "ultimo": 1.0,
+   "massimo": 1.0,
+   "mancanti": 0,
+   "esito": null,
+   "chiuso": false
+  }
+ }
 }
