@@ -1,13 +1,13 @@
 # Test memecoin (SOLDI FINTI)
 
-Ultimo controllo: **02/01 alle 08:27**
+Ultimo controllo: **02/01 alle 09:12**
 
-1 € finto per token. Ancora aperti: 24
+1 € finto per token. Ancora aperti: 21
 
 | Gruppo | Token | x2 | x10 | x20 | A -50% o peggio | Risultato |
 |---|---|---|---|---|---|---|
-| Tutti | 725 | 123 | 6 | 2 | 638 | -210.18 € |
-| Punti 3-4 | 347 | 57 | 2 | 1 | 322 | -104.56 € |
-| Punti 0-2 | 378 | 66 | 4 | 1 | 316 | -105.62 € |
+| Tutti | 726 | 123 | 6 | 2 | 642 | -212.63 € |
+| Punti 3-4 | 347 | 57 | 2 | 1 | 322 | -104.39 € |
+| Punti 0-2 | 379 | 66 | 4 | 1 | 320 | -108.24 € |
 
 Risultato = guadagno o perdita vendendo a x2, a -50% o dopo 48 ore.
